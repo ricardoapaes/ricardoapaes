@@ -26,11 +26,11 @@
 
 #### 🔨 Latest Pull Requests I published | Últimas solicitações pull que publiquei
 
+- [🐛 [GEST-3282] Corrigir resolução de base_path e config no container](https://github.com/likesistemas/eloquent-ide-helper/pull/7) on [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) (today)
 - [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/24) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (2 weeks ago)
 - [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/23) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (2 weeks ago)
 - [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/22) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (2 weeks ago)
 - [🔧 [DOPS-190] Verificar infraestrutura PHP após CVE publicadas](https://github.com/likesistemas/php/pull/50) on [likesistemas/php](https://github.com/likesistemas/php) (1 month ago)
-- [✨ [EIC-1028] Implementar busca reversa local de CEP por endereço ](https://github.com/ricardoapaes/opencep/pull/4) on [ricardoapaes/opencep](https://github.com/ricardoapaes/opencep) (2 months ago)
 
 #### ⭐ Recent stars | Estrelas recentes
 
