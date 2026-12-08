@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on | Confira no que estou trabalhando atualmente
 
+- [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) - Using `barryvdh/laravel-ide-helper` without laravel framework. (today)
 - [ricardoapaes/site-builder-skill](https://github.com/ricardoapaes/site-builder-skill) (2 weeks ago)
 - [likesistemas/nginx](https://github.com/likesistemas/nginx) (2 weeks ago)
 - [likesistemas/php](https://github.com/likesistemas/php) - Container Docker em PHP-FPM  (1 month ago)
 - [ricardoapaes/opencep](https://github.com/ricardoapaes/opencep) - API de consulta de CEPs brasileiros com cache local e fallback automático para ViaCEP. Compatível 100% com a API do ViaCEP. (2 months ago)
-- [ricardoapaes/bore-server](https://github.com/ricardoapaes/bore-server) - Bore server with https and subdomain. (4 months ago)
 
 #### 🌱 My latest projects | Meus últimos projetos
 
@@ -18,11 +18,11 @@
 
 #### 🔭 Latest releases I've contributed to | Últimos lançamentos para os quais contribuí
 
+- [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) ([v2.0.1](https://github.com/likesistemas/eloquent-ide-helper/releases/tag/v2.0.1), today) - Using `barryvdh/laravel-ide-helper` without laravel framework.
 - [likesistemas/sistema-core](https://github.com/likesistemas/sistema-core) ([v2026.10.v2](https://github.com/likesistemas/sistema-core/releases/tag/v2026.10.v2), 1 month ago) - Container Docker que faz o deploy.
 - [likesistemas/php-dev](https://github.com/likesistemas/php-dev) ([v2026.10](https://github.com/likesistemas/php-dev/releases/tag/v2026.10), 1 month ago) - PHP container for development.
 - [likesistemas/php](https://github.com/likesistemas/php) ([v2026.10](https://github.com/likesistemas/php/releases/tag/v2026.10), 1 month ago) - Container Docker em PHP-FPM 
 - [likesistemas/codeception-github-reporter](https://github.com/likesistemas/codeception-github-reporter) ([v0.6.0](https://github.com/likesistemas/codeception-github-reporter/releases/tag/v0.6.0), 7 months ago) - Reports unit test data for a pull request.
-- [ricardoapaes/docker-java-jlink](https://github.com/ricardoapaes/docker-java-jlink) ([v1.1.0](https://github.com/ricardoapaes/docker-java-jlink/releases/tag/v1.1.0), 7 months ago) - Imagem do Docker para gerar um jre usando jlink
 
 #### 🔨 Latest Pull Requests I published | Últimas solicitações pull que publiquei
 
