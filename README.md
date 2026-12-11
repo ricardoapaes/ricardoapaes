@@ -3,8 +3,8 @@
 #### 👷 Check out what I'm currently working on | Confira no que estou trabalhando atualmente
 
 - [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) - Using `barryvdh/laravel-ide-helper` without laravel framework. (3 days ago)
-- [likesistemas/nginx](https://github.com/likesistemas/nginx) (2 weeks ago)
 - [ricardoapaes/site-builder-skill](https://github.com/ricardoapaes/site-builder-skill) (2 weeks ago)
+- [likesistemas/nginx](https://github.com/likesistemas/nginx) (2 weeks ago)
 - [likesistemas/php](https://github.com/likesistemas/php) - Container Docker em PHP-FPM  (1 month ago)
 - [ricardoapaes/opencep](https://github.com/ricardoapaes/opencep) - API de consulta de CEPs brasileiros com cache local e fallback automático para ViaCEP. Compatível 100% com a API do ViaCEP. (2 months ago)
 
