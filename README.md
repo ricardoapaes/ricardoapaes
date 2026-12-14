@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on | Confira no que estou trabalhando atualmente
 
-- [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) - Using `barryvdh/laravel-ide-helper` without laravel framework. (5 days ago)
-- [ricardoapaes/site-builder-skill](https://github.com/ricardoapaes/site-builder-skill) (2 weeks ago)
-- [likesistemas/nginx](https://github.com/likesistemas/nginx) (2 weeks ago)
+- [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) - Using `barryvdh/laravel-ide-helper` without laravel framework. (6 days ago)
+- [ricardoapaes/site-builder-skill](https://github.com/ricardoapaes/site-builder-skill) (3 weeks ago)
+- [likesistemas/nginx](https://github.com/likesistemas/nginx) (3 weeks ago)
 - [likesistemas/php](https://github.com/likesistemas/php) - Container Docker em PHP-FPM  (1 month ago)
 - [ricardoapaes/opencep](https://github.com/ricardoapaes/opencep) - API de consulta de CEPs brasileiros com cache local e fallback automático para ViaCEP. Compatível 100% com a API do ViaCEP. (2 months ago)
 
@@ -18,7 +18,7 @@
 
 #### 🔭 Latest releases I've contributed to | Últimos lançamentos para os quais contribuí
 
-- [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) ([v2.0.1](https://github.com/likesistemas/eloquent-ide-helper/releases/tag/v2.0.1), 5 days ago) - Using `barryvdh/laravel-ide-helper` without laravel framework.
+- [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) ([v2.0.1](https://github.com/likesistemas/eloquent-ide-helper/releases/tag/v2.0.1), 6 days ago) - Using `barryvdh/laravel-ide-helper` without laravel framework.
 - [likesistemas/sistema-core](https://github.com/likesistemas/sistema-core) ([v2026.10.v2](https://github.com/likesistemas/sistema-core/releases/tag/v2026.10.v2), 1 month ago) - Container Docker que faz o deploy.
 - [likesistemas/php-dev](https://github.com/likesistemas/php-dev) ([v2026.10](https://github.com/likesistemas/php-dev/releases/tag/v2026.10), 1 month ago) - PHP container for development.
 - [likesistemas/php](https://github.com/likesistemas/php) ([v2026.10](https://github.com/likesistemas/php/releases/tag/v2026.10), 1 month ago) - Container Docker em PHP-FPM 
@@ -26,10 +26,10 @@
 
 #### 🔨 Latest Pull Requests I published | Últimas solicitações pull que publiquei
 
-- [🐛 [GEST-3282] Corrigir resolução de base_path e config no container](https://github.com/likesistemas/eloquent-ide-helper/pull/7) on [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) (5 days ago)
-- [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/24) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (2 weeks ago)
-- [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/23) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (2 weeks ago)
-- [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/22) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (2 weeks ago)
+- [🐛 [GEST-3282] Corrigir resolução de base_path e config no container](https://github.com/likesistemas/eloquent-ide-helper/pull/7) on [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) (6 days ago)
+- [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/24) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (3 weeks ago)
+- [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/23) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (3 weeks ago)
+- [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/22) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (3 weeks ago)
 - [🔧 [DOPS-190] Verificar infraestrutura PHP após CVE publicadas](https://github.com/likesistemas/php/pull/50) on [likesistemas/php](https://github.com/likesistemas/php) (1 month ago)
 
 #### ⭐ Recent stars | Estrelas recentes
