@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on | Confira no que estou trabalhando atualmente
 
-- [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) - Using `barryvdh/laravel-ide-helper` without laravel framework. (1 week ago)
+- [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) - Using `barryvdh/laravel-ide-helper` without laravel framework. (2 weeks ago)
 - [ricardoapaes/site-builder-skill](https://github.com/ricardoapaes/site-builder-skill) (4 weeks ago)
 - [likesistemas/nginx](https://github.com/likesistemas/nginx) (4 weeks ago)
 - [likesistemas/php](https://github.com/likesistemas/php) - Container Docker em PHP-FPM  (2 months ago)
@@ -18,15 +18,15 @@
 
 #### 🔭 Latest releases I've contributed to | Últimos lançamentos para os quais contribuí
 
-- [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) ([v2.0.1](https://github.com/likesistemas/eloquent-ide-helper/releases/tag/v2.0.1), 1 week ago) - Using `barryvdh/laravel-ide-helper` without laravel framework.
-- [likesistemas/sistema-core](https://github.com/likesistemas/sistema-core) ([v2026.10.v2](https://github.com/likesistemas/sistema-core/releases/tag/v2026.10.v2), 1 month ago) - Container Docker que faz o deploy.
+- [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) ([v2.0.1](https://github.com/likesistemas/eloquent-ide-helper/releases/tag/v2.0.1), 2 weeks ago) - Using `barryvdh/laravel-ide-helper` without laravel framework.
+- [likesistemas/sistema-core](https://github.com/likesistemas/sistema-core) ([v2026.10.v2](https://github.com/likesistemas/sistema-core/releases/tag/v2026.10.v2), 2 months ago) - Container Docker que faz o deploy.
 - [likesistemas/php-dev](https://github.com/likesistemas/php-dev) ([v2026.10](https://github.com/likesistemas/php-dev/releases/tag/v2026.10), 2 months ago) - PHP container for development.
 - [likesistemas/php](https://github.com/likesistemas/php) ([v2026.10](https://github.com/likesistemas/php/releases/tag/v2026.10), 2 months ago) - Container Docker em PHP-FPM 
 - [likesistemas/codeception-github-reporter](https://github.com/likesistemas/codeception-github-reporter) ([v0.6.0](https://github.com/likesistemas/codeception-github-reporter/releases/tag/v0.6.0), 8 months ago) - Reports unit test data for a pull request.
 
 #### 🔨 Latest Pull Requests I published | Últimas solicitações pull que publiquei
 
-- [🐛 [GEST-3282] Corrigir resolução de base_path e config no container](https://github.com/likesistemas/eloquent-ide-helper/pull/7) on [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) (1 week ago)
+- [🐛 [GEST-3282] Corrigir resolução de base_path e config no container](https://github.com/likesistemas/eloquent-ide-helper/pull/7) on [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) (2 weeks ago)
 - [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/24) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (4 weeks ago)
 - [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/23) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (4 weeks ago)
 - [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/22) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (4 weeks ago)
