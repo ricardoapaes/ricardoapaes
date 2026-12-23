@@ -26,11 +26,11 @@
 
 #### 🔨 Latest Pull Requests I published | Últimas solicitações pull que publiquei
 
+- [✨ [DOPS-197] Adicionar suporte ao PHP 8.6](https://github.com/likesistemas/sistema-core/pull/38) on [likesistemas/sistema-core](https://github.com/likesistemas/sistema-core) (today)
 - [✨ [DOPS-197] Adicionar suporte ao PHP 8.6](https://github.com/likesistemas/php-dev/pull/25) on [likesistemas/php-dev](https://github.com/likesistemas/php-dev) (today)
 - [🔧 [DOPS-197] Atualizar patches de segurança do PHP 8.2 a 8.5](https://github.com/likesistemas/php/pull/51) on [likesistemas/php](https://github.com/likesistemas/php) (1 day ago)
 - [🐛 [GEST-3282] Corrigir resolução de base_path e config no container](https://github.com/likesistemas/eloquent-ide-helper/pull/7) on [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) (2 weeks ago)
 - [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/24) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (1 month ago)
-- [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/23) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (1 month ago)
 
 #### ⭐ Recent stars | Estrelas recentes
 
