@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on | Confira no que estou trabalhando atualmente
 
+- [likesistemas/sistema-core](https://github.com/likesistemas/sistema-core) - Container Docker que faz o deploy. (today)
 - [likesistemas/php](https://github.com/likesistemas/php) - Container Docker em PHP-FPM  (1 day ago)
 - [likesistemas/php-dev](https://github.com/likesistemas/php-dev) - PHP container for development. (1 day ago)
 - [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) - Using `barryvdh/laravel-ide-helper` without laravel framework. (2 weeks ago)
 - [ricardoapaes/site-builder-skill](https://github.com/ricardoapaes/site-builder-skill) (1 month ago)
-- [likesistemas/nginx](https://github.com/likesistemas/nginx) (1 month ago)
 
 #### 🌱 My latest projects | Meus últimos projetos
 
