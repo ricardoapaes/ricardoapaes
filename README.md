@@ -3,10 +3,10 @@
 #### 👷 Check out what I'm currently working on | Confira no que estou trabalhando atualmente
 
 - [likesistemas/php](https://github.com/likesistemas/php) - Container Docker em PHP-FPM  (1 day ago)
+- [likesistemas/php-dev](https://github.com/likesistemas/php-dev) - PHP container for development. (1 day ago)
 - [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) - Using `barryvdh/laravel-ide-helper` without laravel framework. (2 weeks ago)
-- [likesistemas/nginx](https://github.com/likesistemas/nginx) (1 month ago)
 - [ricardoapaes/site-builder-skill](https://github.com/ricardoapaes/site-builder-skill) (1 month ago)
-- [ricardoapaes/opencep](https://github.com/ricardoapaes/opencep) - API de consulta de CEPs brasileiros com cache local e fallback automático para ViaCEP. Compatível 100% com a API do ViaCEP. (2 months ago)
+- [likesistemas/nginx](https://github.com/likesistemas/nginx) (1 month ago)
 
 #### 🌱 My latest projects | Meus últimos projetos
 
@@ -26,11 +26,11 @@
 
 #### 🔨 Latest Pull Requests I published | Últimas solicitações pull que publiquei
 
+- [✨ [DOPS-197] Adicionar suporte ao PHP 8.6](https://github.com/likesistemas/php-dev/pull/25) on [likesistemas/php-dev](https://github.com/likesistemas/php-dev) (today)
 - [🔧 [DOPS-197] Atualizar patches de segurança do PHP 8.2 a 8.5](https://github.com/likesistemas/php/pull/51) on [likesistemas/php](https://github.com/likesistemas/php) (1 day ago)
 - [🐛 [GEST-3282] Corrigir resolução de base_path e config no container](https://github.com/likesistemas/eloquent-ide-helper/pull/7) on [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) (2 weeks ago)
 - [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/24) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (1 month ago)
 - [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/23) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (1 month ago)
-- [🔒️ [DOPS-194] Atualizar container nginx para última versão](https://github.com/likesistemas/nginx/pull/22) on [likesistemas/nginx](https://github.com/likesistemas/nginx) (1 month ago)
 
 #### ⭐ Recent stars | Estrelas recentes
 
