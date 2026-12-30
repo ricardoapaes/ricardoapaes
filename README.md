@@ -4,8 +4,8 @@
 
 - [ricardoapaes/projetos-3d](https://github.com/ricardoapaes/projetos-3d) (1 day ago)
 - [likesistemas/sistema-core](https://github.com/likesistemas/sistema-core) - Container Docker que faz o deploy. (1 week ago)
-- [likesistemas/php-dev](https://github.com/likesistemas/php-dev) - PHP container for development. (1 week ago)
 - [likesistemas/php](https://github.com/likesistemas/php) - Container Docker em PHP-FPM  (1 week ago)
+- [likesistemas/php-dev](https://github.com/likesistemas/php-dev) - PHP container for development. (1 week ago)
 - [likesistemas/eloquent-ide-helper](https://github.com/likesistemas/eloquent-ide-helper) - Using `barryvdh/laravel-ide-helper` without laravel framework. (3 weeks ago)
 
 #### 🌱 My latest projects | Meus últimos projetos
